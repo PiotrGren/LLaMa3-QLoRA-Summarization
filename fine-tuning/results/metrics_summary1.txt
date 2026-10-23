@@ -1,0 +1,17 @@
+Batch 1
+Base Model:
+  Rouge1 Avg: 0.1344
+  Rouge2 Avg: 0.1320
+  Rougel Avg: 0.1344
+  Rougelsum Avg: 0.1344
+  Bleu Avg: 0.0677
+  Length ratio Avg: None
+
+Fine-Tuned Model:
+  Rouge1 Avg: 0.1491
+  Rouge2 Avg: 0.1465
+  Rougel Avg: 0.1491
+  Rougelsum Avg: 0.1491
+  Bleu Avg: 0.0770
+  Length ratio Avg: None
+

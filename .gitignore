@@ -1,0 +1,23 @@
+# Secrets and credentials
+.env
+*token*.txt
+*.ppk
+*_key
+*.pem
+
+# Training artefacts (too large for git)
+peft-meta-llama-3/checkpoint-*/
+*.safetensors
+*.bin
+*.pt
+tokenizer.json
+logs/
+
+# Python / IDE
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+*.swp
+.vscode/

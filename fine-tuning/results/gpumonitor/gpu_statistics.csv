@@ -1,0 +1,2 @@
+,memory_used_max,memory_used_mean,memory_used_min,gpu_utilization_max,gpu_utilization_mean,gpu_utilization_min,temperature_max,temperature_mean,temperature_min,power_usage_max,power_usage_mean,power_usage_min
+1,39532.125,39170.473771541976,9060.125,100.0,99.70770235642868,0.0,67.0,65.18752951816309,30.0,345.819,247.47388248002815,46.229
