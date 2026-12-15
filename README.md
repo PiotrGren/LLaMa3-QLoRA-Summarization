@@ -1,5 +1,15 @@
 # Llama 3 8B: QLoRA Fine-Tuning for News Summarisation
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white" alt="PyTorch">
+  <img src="https://img.shields.io/badge/Transformers-FFD21E?logo=huggingface&logoColor=black" alt="Transformers">
+  <img src="https://img.shields.io/badge/PEFT%20%28QLoRA%29-FF9D00?logo=huggingface&logoColor=black" alt="PEFT (QLoRA)">
+  <img src="https://img.shields.io/badge/bitsandbytes-5C5C5C" alt="bitsandbytes">
+  <img src="https://img.shields.io/badge/TRL-FFB000" alt="TRL">
+  <img src="https://img.shields.io/badge/NVIDIA%20A100-76B900?logo=nvidia&logoColor=white" alt="NVIDIA A100">
+</p>
+
 Code and results from my B.Sc. Eng. thesis, *Fine-Tuning Large Language Models* (original title in Polish: *Proces dostrajania (Fine-Tuning) dużych modeli językowych*). Rzeszów University of Technology, Data Engineering & Analysis, 2025, defence grade 5.0/5.0.
 
 The thesis covers parameter-efficient fine-tuning (PEFT) of large language models in theory and in practice:
